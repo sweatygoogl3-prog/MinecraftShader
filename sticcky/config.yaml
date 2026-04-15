@@ -1,0 +1,7 @@
+max_ram_mb: 512
+max_cpu_percent: 50
+workspace_dir: "workspace"
+max_retries: 3
+ui:
+  enabled: true
+  refresh_ms: 300
